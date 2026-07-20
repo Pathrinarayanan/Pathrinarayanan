@@ -1,0 +1,19 @@
+README.md
+  s_1423a44b656e5e::t_1de6e1ff765b0f 3,5,7-8,10-15,19-37,39,41,43,45,47,49,51-52,54,58-59
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.14",
+  "base_commit_sha": "b117d252f8a39242bd90cd68eeb6dde00df6d678",
+  "prompts": {},
+  "sessions": {
+    "s_1423a44b656e5e": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "67d1e67c-769b-489f-8e99-31ba82fbf8e8",
+        "model": "default"
+      },
+      "human_author": "Pathri N <pathrinarayananmdu@gmail.com>"
+    }
+  }
+}
