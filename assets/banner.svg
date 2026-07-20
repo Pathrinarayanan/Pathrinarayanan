@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Pathri Narayanan — Android Kotlin Jetpack Compose">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f1419"/>
+      <stop offset="55%" stop-color="#15202b"/>
+      <stop offset="100%" stop-color="#1a2332"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3ddc84"/>
+      <stop offset="100%" stop-color="#64b5f6"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" fill="url(#bg)"/>
+
+  <!-- Subtle geometric grid (mobile / Android vibe) -->
+  <g stroke="#2a3544" stroke-width="1" opacity="0.55" fill="none">
+    <path d="M0 80 H1200"/>
+    <path d="M0 160 H1200"/>
+    <path d="M0 240 H1200"/>
+    <path d="M150 0 V320"/>
+    <path d="M300 0 V320"/>
+    <path d="M450 0 V320"/>
+    <path d="M600 0 V320"/>
+    <path d="M750 0 V320"/>
+    <path d="M900 0 V320"/>
+    <path d="M1050 0 V320"/>
+  </g>
+
+  <!-- Diagonal accent lines -->
+  <g stroke="#3ddc84" stroke-width="1.2" opacity="0.18" fill="none">
+    <path d="M980 0 L1200 120"/>
+    <path d="M1040 0 L1200 90"/>
+    <path d="M1100 0 L1200 55"/>
+  </g>
+
+  <!-- Phone outline (subtle) -->
+  <g transform="translate(980,70)" fill="none" stroke="#64b5f6" stroke-width="1.5" opacity="0.35">
+    <rect x="0" y="0" width="110" height="180" rx="14"/>
+    <rect x="12" y="22" width="86" height="130" rx="4"/>
+    <circle cx="55" cy="168" r="6"/>
+  </g>
+
+  <!-- Accent bar -->
+  <rect x="72" y="118" width="4" height="84" rx="2" fill="url(#accent)"/>
+
+  <!-- Name -->
+  <text x="96" y="155" fill="#e8eef4" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="48" font-weight="700" letter-spacing="2.5">PATHRI NARAYANAN</text>
+
+  <!-- Subtitle -->
+  <text x="96" y="195" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="500" letter-spacing="0.8">Android · Kotlin · Jetpack Compose</text>
+
+  <!-- Location -->
+  <text x="96" y="232" fill="#6b7c8f" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" letter-spacing="0.4">Madurai, India</text>
+</svg>
