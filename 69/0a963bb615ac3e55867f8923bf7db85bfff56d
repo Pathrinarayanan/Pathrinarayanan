@@ -1,0 +1,21 @@
+README.md
+  s_c3d14c0f7064da::t_ccbcd5a73dc251 1,3,5,7,9-15,17,19,21-27,31,33,35-51
+assets/banner.svg
+  s_c3d14c0f7064da::t_9fcb1da2b749ac 1-56
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.14",
+  "base_commit_sha": "690a963bb615ac3e55867f8923bf7db85bfff56d",
+  "prompts": {},
+  "sessions": {
+    "s_c3d14c0f7064da": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "79a93776-8778-4fc1-bb60-8295cd8d96e1",
+        "model": "default"
+      },
+      "human_author": "Pathri N <pathrinarayananmdu@gmail.com>"
+    }
+  }
+}
