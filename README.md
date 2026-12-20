@@ -1,61 +1,86 @@
 <div align="center">
 
-<img src="./assets/banner.png" alt="Pathri Narayanan — Android · Kotlin · Jetpack Compose" width="100%" />
+<img src="./assets/banner.png" alt="Pathri Narayanan, Android engineer, Kotlin and Jetpack Compose" width="100%" />
 
-# Pathri Narayanan
+# Hi, I'm Pathri 👋
 
-**Android developer** focused on **Kotlin** & **Jetpack Compose**  
-Building apps with auth, networking, and local storage — and shipping them as portfolio projects.
+**Android Engineer (SDE II)** · Kotlin · Jetpack Compose · Chennai, India
 
-[![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
-[![Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)](https://developer.android.com/jetpack/compose)
-[![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/)
-[![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)](https://firebase.google.com/)
+I build fast, polished Android apps and the Compose UI pieces behind them.  
+Day job: the [CaratLane](https://www.caratlane.com/) shopping app (5M+ users). Nights: libraries and launcher experiments.
 
-[Portfolio](https://bathri-f531b.web.app/) · [LinkedIn](https://www.linkedin.com/in/pathrinarayanan) · [LeetCode](https://leetcode.com/u/pathrinarayananmdu/) · [Email](mailto:pathrinarayananmdu@gmail.com)
-
-</div>
-
----
-
-### Featured projects I built
-
-| | Project | Stack highlights |
-|:--:|:--|:--|
-| 🍔 | **[Food Delivery App](https://github.com/Pathrinarayanan/foodAppUICompose)** — Compose app with auth, menus, cart/wishlist flows | Hilt · Retrofit · Firebase Auth |
-| ⛅ | **[Weather App](https://github.com/Pathrinarayanan/weatherApp)** — Live weather UI in Jetpack Compose | Retrofit · Compose |
-| 🎯 | **[Goal Tracker](https://github.com/Pathrinarayanan/goal)** — Goals & check-ins with cloud sync | Firebase Auth · Firestore |
-| ✅ | **[HabitNote](https://github.com/Pathrinarayanan/habitnote)** — Local-first habit tracking | Room · Compose |
-| 💬 | **[Chat App](https://github.com/Pathrinarayanan/chatapp)** — Realtime messaging (college / personal project) | Firebase · Android |
-
----
-
-### Experience
-
-**Android Developer Intern** @ [CaratLane](https://www.caratlane.com/)  
-`Dec 2023 – May 2024` · Chennai  
-Worked on Android features for a jewelry e-commerce product under a tech lead mentor.
-
-Also: research papers on emotion recognition (conference + book chapter) — see [portfolio](https://bathri-f531b.web.app/).
-
----
-
-### Tech I use day-to-day
-
-`Kotlin` · `Jetpack Compose` · `Coroutines` · `Hilt` · `Retrofit` · `Room` · `Firebase` · `MVVM`
-
----
-
-### Currently
-
-Open to **Android (Kotlin / Compose)** roles.  
-Actively cleaning up and documenting my best personal projects on GitHub.
-
----
-
-<div align="center">
-
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=Pathrinarayanan&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pathrinarayanan&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+[![Portfolio](https://img.shields.io/badge/Portfolio-000?style=flat-square&logo=firebase&logoColor=FFCA28)](https://bathri-f531b.web.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pathrinarayanan)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/u/pathrinarayananmdu/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:pathrinarayananmdu@gmail.com)
 
 </div>
+
+---
+
+## 🚀 Featured work
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### [iOS Launcher for Android](https://github.com/Pathrinarayanan/IosLauncherAndroid)
+An iOS-style home screen written from scratch in Compose. It has Liquid Glass surfaces (an AGSL shader), gyroscope parallax, an app-open zoom, folders, an App Library and search.
+
+`Compose` `AGSL shaders` `Sensors` `Animation`
+
+</td>
+<td width="50%" valign="top">
+
+### [FunKick](https://github.com/Pathrinarayanan/funkick)
+A group-first weekend plans app for Chennai: discover, join, host and chat with the crew. Business rules live in a pure-Kotlin domain layer with unit tests, behind a swappable repository.
+
+`Compose` `Hilt` `Flow` `DataStore` `Clean architecture`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [CurvedBottomBar](https://github.com/Pathrinarayanan/CurvedBottomBar) · library
+Notched and floating-ball bottom navigation bars for Compose, drawn with Canvas and Bézier curves and animated with springs. Published on JitPack.
+
+`Library` `Canvas` `JitPack`
+
+</td>
+<td width="50%" valign="top">
+
+### [DuoMotion](https://github.com/Pathrinarayanan/IosDuoEffect) · library
+`Modifier.duoFold()`: tilt the phone and the screen folds open like frosted glass. Built on a sensor-driven motion pipeline and runtime shaders.
+
+`Library` `RuntimeShader` `Sensors` `Multi-module`
+
+</td>
+</tr>
+</table>
+
+More: [Food delivery app](https://github.com/Pathrinarayanan/foodAppUICompose) (Hilt, Retrofit, Firebase Auth) · [HabitNote](https://github.com/Pathrinarayanan/habitnote) (Room) · [Goal tracker](https://github.com/Pathrinarayanan/goal) (Firestore)
+
+---
+
+## 💼 At work
+
+**SDE II, Android @ CaratLane (a Tata company)** · since 2024 (SDE I, intern before that)
+
+- Cut home-page load from **1.5 s to 300 ms** and listing pages from **3 s to under 1 s**. I benchmarked against competitors with Appium, traced bottlenecks with Firebase Performance, then fixed them with network and CDN caching and by splitting heavy APIs.
+- Built a **remote-config service** (Flask, MySQL, CDN) used by several apps, so config changes ship in minutes instead of waiting for a release.
+- Worked on a **native-to-React Native brownfield migration** on the bridgeless/JSI architecture, with fallbacks and two-way navigation.
+- Built sign-in and onboarding (OTP, Google, Firebase), on-device security (Keystore, SSL pinning) and accessibility.
+
+✍️ Writing: an article on the CaratLane engineering blog (Medium, 2025)
+
+---
+
+## 🛠 Toolbox
+
+**Android:** Kotlin · Jetpack Compose · Coroutines & Flow · Hilt · Room · Retrofit · WorkManager · Firebase · MVVM  
+**Also:** React Native · Java · GraphQL · Flask · Appium · JUnit · Espresso · Mockito
+
+---
+
+<div align="center"><sub>B.Tech IT, TCE Madurai · Building in public, one Composable at a time.</sub></div>
