@@ -68,7 +68,7 @@ More: [Food delivery app](https://github.com/Pathrinarayanan/foodAppUICompose) (
 **SDE II, Android @ CaratLane (a Tata company)** · since 2024 (SDE I, intern before that)
 
 - Cut home-page load from **1.5 s to 300 ms** and listing pages from **3 s to under 1 s**. I benchmarked against competitors with Appium, traced bottlenecks with Firebase Performance, then fixed them with network and CDN caching and by splitting heavy APIs.
-- Built **Cerebro**, CaratLane's unified back office. It connects the existing backend systems (the coupon engine, app config, CMS and banners) behind one role-based console, so business teams run campaigns and config without developers. Coupons issued through it have reached lakhs of users. It grew out of my **remote-config service** (Flask, MySQL, CDN), which cut config changes from a release cycle to minutes across several apps.
+- Built **Cerebro**, CaratLane's unified back office. One clean, user-friendly console connects the existing backend systems: **coupons, app config, CMS and banners**. **Role-based access** controls who can see and change each part, so business teams run campaigns and config themselves without developers. Coupons issued through it have reached lakhs of users. It grew out of my **remote-config service** (Flask, MySQL, CDN), which cut config changes from a release cycle to minutes across several apps.
 - Worked on a **native-to-React Native brownfield migration** on the bridgeless/JSI architecture, with fallbacks and two-way navigation.
 - Built sign-in and onboarding (OTP, Google, Firebase), on-device security (Keystore, SSL pinning) and accessibility.
 
