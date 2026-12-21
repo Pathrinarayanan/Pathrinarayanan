@@ -9,7 +9,7 @@
 I build fast, polished Android apps and the Compose UI pieces behind them.  
 Day job: the [CaratLane](https://www.caratlane.com/) shopping app (5M+ users). Nights: libraries and launcher experiments.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-000?style=flat-square&logo=firebase&logoColor=FFCA28)](https://bathri-f531b.web.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000?style=flat-square&logo=firebase&logoColor=FFCA28)](https://pathrinarayanan.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pathrinarayanan)
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/u/pathrinarayananmdu/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:pathrinarayananmdu@gmail.com)
